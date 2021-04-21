@@ -1,0 +1,11 @@
+# JOBi:
+O aplicativo tem como objetivo fornecer intermediação intuitiva na contratação de prestadores de serviços gerais, o que inclui serviços em empresas e no lar, por quem necessita desses serviços.
+
+# Equipe:
+* [Naum Celestino](https://github.com/NaumCS)
+* [Manassés Silva](https://github.com/manassesss)
+* [Mizael Gonçalves](https://github.com/mizaelgoonfs)
+* [Pedro Lucca](https://github.com/PedroLucca)
+
+# Documentação:
+Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d/1QA-XDk0OpdktI2F2VDMTOmcYdPj37-9YLfUT_MO_F5Q/edit?usp=sharing)
