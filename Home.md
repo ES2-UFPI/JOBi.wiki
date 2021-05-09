@@ -14,4 +14,4 @@ Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/
 # Tutoriais:
 No âmbito de consolidar e repassar o conhecimento utilizado para o funcionamento do aplicativo, esta seção apresentará os tópicos com informações sobre as ferramentas e tecnologias utilizadas.
 
-* [Tutorial de Chat utilizando WebSocket](https://github.com/ES2-UFPI/JOBi/wiki/Chat)
+* [Tutorial de Chat utilizando WebSocket](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-Chat)
