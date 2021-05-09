@@ -1,5 +1,5 @@
 # JOBi:
-O aplicativo tem como objetivo fornecer intermediação intuitiva na contratação de prestadores de serviços gerais, o que inclui serviços em empresas e no lar, por quem necessita desses serviços.
+O aplicativo Web, tem como objetivo fornecer intermediação intuitiva na contratação de prestadores de serviços gerais, o que inclui serviços em empresas e no lar, por quem necessita desses serviços.
 
 # Equipe:
 * [Naum Celestino](https://github.com/NaumCS)
@@ -11,3 +11,5 @@ O aplicativo tem como objetivo fornecer intermediação intuitiva na contrataç�
 Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d/1QA-XDk0OpdktI2F2VDMTOmcYdPj37-9YLfUT_MO_F5Q/edit?usp=sharing)
 
 Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/d/1nkT4rShoQw1KrExlg106cv0ZsL32pCoeMQEryTX_uVo/edit?usp=sharing)
+
+#Tutoriais:
