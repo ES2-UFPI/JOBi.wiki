@@ -9,7 +9,6 @@ Este espaço cumpre o propósito de conter toda a documentação e informação 
 
 # Documentação:
 Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d/1QA-XDk0OpdktI2F2VDMTOmcYdPj37-9YLfUT_MO_F5Q/edit?usp=sharing)
-
 Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/d/1nkT4rShoQw1KrExlg106cv0ZsL32pCoeMQEryTX_uVo/edit?usp=sharing)
 
 # Tutoriais:
