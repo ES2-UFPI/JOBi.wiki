@@ -12,3 +12,6 @@ Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d
 Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/d/1nkT4rShoQw1KrExlg106cv0ZsL32pCoeMQEryTX_uVo/edit?usp=sharing)
 
 # Tutoriais:
+No âmbito de consolidar e repassar o conhecimento utilizado para o funcionamento do aplicativo, esta seção apresentará os tópicos com informações sobre as ferramentas e tecnologias utilizadas.
+
+* [Tutorial de Chat utilizando WebSocket](https://github.com/ES2-UFPI/JOBi/wiki/Chat)
