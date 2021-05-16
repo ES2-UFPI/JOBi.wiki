@@ -3,7 +3,7 @@
 | Tópicos  |  Informações  |
 | ------------------- | ------------------- |
 |  Data de Início |  17/06/2021 |
-|  Data de Término |  Célula de conteúdo |
+|  Data de Término |   |
 |  Total de Pontos |  27 pontos |
 |  Duração |  15 dias |
 ## Estórias do Sprint
