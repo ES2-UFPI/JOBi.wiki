@@ -6,12 +6,15 @@
 |  Data de Término |   |
 |  Total de Pontos |  27 pontos |
 |  Duração |  15 dias |
-## Estórias do Sprint
-| Numero|  Estória  | Pontos |
-| ------------------- | ------------------- | ------------------- |
-|  1 |  Cadastrar usuário | 6 |
-|  2 |  Criar perfil de prestador | 3 |
-|  3 |  Criar perfil de contratante | 2 |
-|  4 |  Chat | 16 |
+
+## História do Sprint
+| Casos de Uso |  Tarefa  | Pontos |  Issues |Responsável | Finalizada |
+| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+|  Cadastro de usuários |  Cadastrar usuário | 6 |  |  | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de usuários |  Criar perfil de prestador | 3 |  |  | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de usuários |  Criar perfil de contratante | 2 |  |  | <ul><li>- [ ] Sim </li></ul> |
+|  Troca de mensagens |  Chat | 16 |  |  | <ul><li>- [ ] Sim </li></ul> |
+
+
 
 
