@@ -10,7 +10,7 @@ Este espaço cumpre o propósito de conter toda a documentação e informação 
 # Documentação:
 Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d/1QA-XDk0OpdktI2F2VDMTOmcYdPj37-9YLfUT_MO_F5Q/edit?usp=sharing)<br>
 Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/d/1nkT4rShoQw1KrExlg106cv0ZsL32pCoeMQEryTX_uVo/edit?usp=sharing)<br>
-Product Backlog: [JOBi - PB](https://docs.google.com/spreadsheets/d/1MfUfabIuWWpPveZb0NLLJZ44sx6hJdPKFfPW25VE1BU/edit?usp=sharing)
+Product Backlog: [JOBi - PB](https://docs.google.com/spreadsheets/d/1MfUfabIuWWpPveZb0NLLJZ44sx6hJdPKFfPW25VE1BU/edit?usp=sharing)<br>
 Plano de iterações: [PI - JOBi](https://github.com/ES2-UFPI/JOBi/wiki/Plano-de-itera%C3%A7%C3%B5es)
 
 # Tutoriais:
