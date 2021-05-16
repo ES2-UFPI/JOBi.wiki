@@ -10,10 +10,10 @@
 ## História do Sprint
 | Casos de Uso |  Tarefa  | Pontos |  Issues |Responsável | Finalizada |
 | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
-|  Cadastro de usuários |  Cadastrar usuário | 6 |  |  | <ul><li>- [ ] Sim </li></ul> |
-|  Cadastro de usuários |  Criar perfil de prestador | 3 |  |  | <ul><li>- [ ] Sim </li></ul> |
-|  Cadastro de usuários |  Criar perfil de contratante | 2 |  |  | <ul><li>- [ ] Sim </li></ul> |
-|  Troca de mensagens |  Chat | 16 |  |  | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de usuários |  Cadastrar usuário | 6 |  | Pedro e Naum(Backend) | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de usuários |  Criar perfil de prestador | 3 |  | Pedro e Naum(Backend)<br> Manassés e Mizael(Frontend) | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de usuários |  Criar perfil de contratante | 2 |  | Pedro e Naum(Backend)<br> Manassés e Mizael(Frontend) | <ul><li>- [ ] Sim </li></ul> |
+|  Troca de mensagens |  Chat | 16 |  | Pedro e Naum(Backend)<br> Manassés e Mizael(Frontend) | <ul><li>- [ ] Sim </li></ul> |
 
 
 
