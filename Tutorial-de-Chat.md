@@ -1,6 +1,6 @@
 # Chat de usuários com Socket.IO
 ## Sobre o Socket.IO:
-O [Socket.IO](https://www.npmjs.com/package/socket.io) é uma API muito conhecida em JavaScript, que é utilizada para fazer requisições em protocolo WebSocket, cuja a partir de uma requisição de um cliente, a lib abre uma conexão entre o servidor e o usuário, e permanece aberta para fazer requisições através de um socket enquanto sua utilização ser necessária, diferentemente do protocolo HTTP que apenas gera a conexão durante a requisição e fecha logo após a resposta do servidor.
+O [Socket.IO](https://www.npmjs.com/package/socket.io) é uma API muito conhecida em JavaScript, que é utilizada para fazer requisições em protocolo WebSocket, cuja a partir de uma requisição de um cliente, a lib abre uma conexão entre o servidor e o usuário, e permanece aberta para fazer requisições através de um socket enquanto sua utilização for necessária, diferentemente do protocolo HTTP que apenas gera a conexão durante a requisição e fecha logo após a resposta do servidor.
 ## Instalação:
 ### Windows
 Lib do servidor: `npm i socket.io`
