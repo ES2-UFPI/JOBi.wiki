@@ -11,7 +11,7 @@
 | ------------------- | ------------------- | ------------------- |
 |  1 |  Cadastrar usuário | 6 |
 |  2 |  Criar perfil de prestador | 3 |
-|  3 |  Criar perfil de contrantante | 2 |
+|  3 |  Criar perfil de contratante | 2 |
 |  4 |  Chat | 16 |
 
 
