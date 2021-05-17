@@ -2,7 +2,7 @@
 
 Neste tutorial, vamos entender como iniciar um projeto utilizando o Node.js e Express adequadamente.
 
-## iniciando um projeto
+## Iniciando um projeto
 
 Primeiro, abra o seu Terminal na Pasta do seu projeto. Se você usa o Visual Studio Code, você pode abrir um terminal no próprio editor. Tendo feito isso, siga os seguintes comandos para iniciar um projeto:
 
@@ -66,3 +66,7 @@ e no seu navegador acesse: http://localhost:1313
 Sua pagina deve exibir o texto: Hello World!
 
 e prontinho!
+
+## Utilização
+
+[Tutorial em vídeo](https://drive.google.com/file/d/1G18OnPxziyeThrv5FOp3oTj6dKtKHBne/view?usp=sharing)
