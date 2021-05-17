@@ -54,7 +54,7 @@ Tendo feito isso, agora faremos a parte responsável por responder a requisiçã
 Nos resta, agora, fazer a parte de reposta da requisição, a parte que vai ficar ouvindo na porta 1313 por conexões:
 
 `app.listen(port, () => {`
-  `console.log(`Exemplo de app ouvindo em http://localhost:${port}`)`
+  `console.log(Exemplo de app ouvindo em http://localhost:${port})`
 `})`
 
 E pronto. Agora no seu terminal digite:
