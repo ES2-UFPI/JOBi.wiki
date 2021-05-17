@@ -1,7 +1,7 @@
 # Requisitos:
 Para começar o desenvolvimento utilizando React e Node.js você vai precisar:
-* -> um editor de texto de sua preferência, nós utilizamos o [Visual Studio Code](https://code.visualstudio.com/download)
-* -> uma do node.js
+* um editor de texto de sua preferência, nós utilizamos o [Visual Studio Code](https://code.visualstudio.com/download)
+* uma do node.js
 Os passos seguintes explicam como instalar as demais dependências.
 # Instalação:
 ## Node.js
