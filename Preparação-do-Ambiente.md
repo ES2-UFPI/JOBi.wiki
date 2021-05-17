@@ -24,6 +24,7 @@ Para sua instalação, na pasta do seu Projeto, abra o seu terminal e digite o s
 
 `$ npm install express --save`
 
+Pronto, seu ambiente está pronto para começar a programar!
 
 ## Utilização:
 * [Tutorial em Video](https://drive.google.com/file/d/1F6IXz0uHqKpMrOuQvvsIvokVnLwrNy-F/view?usp=sharing)
