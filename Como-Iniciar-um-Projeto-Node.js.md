@@ -47,14 +47,15 @@ Agora vamos declarar uma constante correspondente a nossa porta local, por onde 
 
 Tendo feito isso, agora faremos a parte responsável por responder a requisição de página.
 
-`app.get('/', (req, res) => {
+app.get('/', (req, res) => {
   res.send('Hello World!')
-})`
+})
 
 Nos resta, agora, fazer a parte de reposta da requisição, a parte que vai ficar ouvindo na porta 1313 por conexões:
-`app.listen(port, () => {
+
+app.listen(port, () => {
   console.log(`Exemplo de app ouvindo em http://localhost:${port}`)
-})`
+})
 
 E pronto. Agora no seu terminal digite:
 
