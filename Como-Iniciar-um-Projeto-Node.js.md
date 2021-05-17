@@ -69,4 +69,4 @@ e prontinho!
 
 ## Utilização
 
-[Tutorial em vídeo](https://drive.google.com/file/d/1G18OnPxziyeThrv5FOp3oTj6dKtKHBne/view?usp=sharing)
+* [Tutorial em vídeo](https://drive.google.com/file/d/1G18OnPxziyeThrv5FOp3oTj6dKtKHBne/view?usp=sharing)
