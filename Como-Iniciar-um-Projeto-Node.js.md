@@ -33,6 +33,16 @@ Note que após a instalação do Express, aparecerá a pasta _node_modules_ na p
 
 Agora, criemos um arquivo com o nome _app.js_ , esse arquivo vão conter nossas primeiras linhas de código.
 
+Na primeira linha de código, fazemos a importação do Express da seguinte maneira:
+
+`const express = require('express)`
+
+assim, será possível a utilização dos módulos disponíveis no framework. Após isso, declararemos um objeto do tipo Express:
+
+`const app = express()`
+
+
+
 
 
 
