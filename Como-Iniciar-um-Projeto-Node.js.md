@@ -35,15 +35,33 @@ Agora, criemos um arquivo com o nome _app.js_ , esse arquivo vão conter nossas 
 
 Na primeira linha de código, fazemos a importação do Express da seguinte maneira:
 
-`const express = require('express)`
+`const express = require('express')`
 
-assim, será possível a utilização dos módulos disponíveis no framework. Após isso, declararemos um objeto do tipo Express:
+Assim, será possível a utilização dos módulos disponíveis no framework. Após isso, declararemos um objeto do tipo Express:
 
 `const app = express()`
 
+Agora vamos declarar uma constante correspondente a nossa porta local, por onde acessaremos localmente a nossa página.
 
+`const port = 1313`
 
+Tendo feito isso, agora faremos a parte responsável por responder a requisição de página.
 
+`app.get('/', (req, res) => {
+  res.send('Hello World!')
+})`
 
+Nos resta, agora, fazer a parte de reposta da requisição, a parte que vai ficar ouvindo na porta 1313 por conexões:
+`app.listen(port, () => {
+  console.log(`Exemplo de app ouvindo em http://localhost:${port}`)
+})`
 
+E pronto. Agora no seu terminal digite:
 
+`node app.js`
+
+e no seu navegador acesse: http://localhost:1313
+
+Sua pagina deve exibir o texto: Hello World!
+
+e prontinho!
