@@ -2,6 +2,8 @@
 
 Neste tutorial, vamos entender como iniciar um projeto utilizando o Node.js e Express adequadamente.
 
+## iniciando um projeto
+
 Primeiro, abra o seu Terminal na Pasta do seu projeto. Se você usa o Visual Studio Code, você pode abrir um terminal no próprio editor. Tendo feito isso, siga os seguintes comandos para iniciar um projeto:
 
 `npm init`
@@ -18,4 +20,20 @@ Este comando vai criar o arquivo package.json, que é onde está toda a configur
 * **license**: Tipo de licença do projeto. (Padrão: ISC)
 
 Após responder essas perguntas, e para confirmar a criação do arquivo é só reponder _yes_.
+
+## Instalando o Express
+
+Havendo feito isso, agora instalamos o Express no nosso projeto. Para isso, execute o comando:
+
+`npm install express --save`
+
+Note que após a instalação do Express, aparecerá a pasta _node_modules_ na pasta do seu projeto, nele estão os módulos que podemos utilizar.
+
+## Primeiras linhas de código
+
+Agora, criemos um arquivo com o nome _app.js_ , esse arquivo vão conter nossas primeiras linhas de código.
+
+
+
+
 
