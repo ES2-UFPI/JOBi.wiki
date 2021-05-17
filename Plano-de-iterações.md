@@ -3,7 +3,7 @@
 | Tópicos  |  Informações  |
 | ------------------- | ------------------- |
 |  Data de Início |  17/06/2021 |
-|  Data de Término |   |
+|  Data de Término |  31/06/2021 |
 |  Total de Pontos |  27 pontos |
 |  Duração |  15 dias |
 
