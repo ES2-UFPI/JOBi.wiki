@@ -16,6 +16,7 @@ Plano de iterações: [PI - JOBi](https://github.com/ES2-UFPI/JOBi/wiki/Plano-de
 # Tutoriais:
 No âmbito de consolidar e repassar o conhecimento utilizado para o funcionamento do aplicativo, esta seção apresentará os tópicos com informações sobre as ferramentas e tecnologias utilizadas.
 
+* [Tutorial de Preparação de Ambiente](https://github.com/ES2-UFPI/JOBi/wiki/Prepara%C3%A7%C3%A3o-de-Ambiente)
 * [Tutorial de Chat utilizando WebSocket](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-Chat)
 * [Tutorial de comunicação com servidor Google Platform](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-comunica%C3%A7%C3%A3o-com-servidor)
 * [Tutorial de persistência de dados utilizando NodeJS + Express + Sequelize ORM](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-persist%C3%AAncia-de-dados)
