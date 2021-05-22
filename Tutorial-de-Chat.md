@@ -5,9 +5,11 @@ O [Socket.IO](https://www.npmjs.com/package/socket.io), se trata de uma bibliote
 ## Comandos:
 ### Windows
 Servidor: `npm i socket.io`<br>
+Cliente:  `npm i socket.io-client`<br>
 
 ### Linux
-Servidor: `npm i socket.io`<br>
+Servidor: `yarn add socket.io`<br>
+Cliente:  `yarn add socket.io-client`<br>
 
 
 
