@@ -11,7 +11,8 @@ Este espaço cumpre o propósito de conter toda a documentação e informação 
 Levantamento de Requisitos: [ERSW - JOBi 1.0](https://docs.google.com/document/d/1QA-XDk0OpdktI2F2VDMTOmcYdPj37-9YLfUT_MO_F5Q/edit?usp=sharing)<br>
 Arquiterura de Software: [Arq.Software - JOBi](https://docs.google.com/document/d/1nkT4rShoQw1KrExlg106cv0ZsL32pCoeMQEryTX_uVo/edit?usp=sharing)<br>
 Product Backlog: [PB - JOBi](https://docs.google.com/spreadsheets/d/1MfUfabIuWWpPveZb0NLLJZ44sx6hJdPKFfPW25VE1BU/edit?usp=sharing)<br>
-Plano de iterações: [PI - JOBi](https://github.com/ES2-UFPI/JOBi/wiki/Plano-de-itera%C3%A7%C3%B5es)
+Plano de iterações: [PI - JOBi](https://github.com/ES2-UFPI/JOBi/wiki/Plano-de-itera%C3%A7%C3%B5es)<br>
+Protótipos do front-end: [JOBi - Site](https://www.figma.com/file/mufnEKgvcptvO5YOWCheNb/JOBi?node-id=2%3A136)
 
 # Tutoriais:
 No âmbito de consolidar e repassar o conhecimento utilizado para o funcionamento do aplicativo, esta seção apresentará os tópicos com informações sobre as ferramentas e tecnologias utilizadas.
