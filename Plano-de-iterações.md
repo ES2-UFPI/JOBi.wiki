@@ -29,7 +29,7 @@
 10. Armazenar dados do usuário logado no frontend.
 11. Implementar o chat no frontend.
 ### Implementado
-Todas as atividades exceto a atividade 10.
+Todas as atividades exceto a atividade 11.
 
 
 
