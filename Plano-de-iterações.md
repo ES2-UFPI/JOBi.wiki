@@ -31,7 +31,7 @@
 ### Implementado
 Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao cadastro de prestadores pelo frontend.
 
-<li> [Avaliação da equipe](https://docs.google.com/spreadsheets/d/1xmZdxxI_Oex8kGRE5h27G58G2QFFwHPWJ--xGCcYje8/edit#gid=0)
+Avaliação da equipe: [Sprint 1](https://docs.google.com/spreadsheets/d/1xmZdxxI_Oex8kGRE5h27G58G2QFFwHPWJ--xGCcYje8/edit#gid=0)
 
 
 
