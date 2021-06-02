@@ -31,6 +31,16 @@
 ### Implementado
 Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao cadastro de prestadores pelo frontend.
 
+## Sprint Retrospective
+### Problemas
+* Ainda não é possível testar a lógica do chat no frontend.
+* Ainda há alguns bugs relacionados ao cadastro de prestadores.
+* Falta de sincronia entre desenvolvimento backend e frontend.
+### Ações
+* Fundamentar a parte visual e lógica de chat no frontend.
+* Corrigir o cadastro de prestador, e outros possíveis bugs na API.
+* Dividir melhor as tarefas entre os integrantes.
+### Avaliação
 * [Avaliação da Sprint](https://docs.google.com/spreadsheets/d/1xmZdxxI_Oex8kGRE5h27G58G2QFFwHPWJ--xGCcYje8/edit#gid=0)
 
 
