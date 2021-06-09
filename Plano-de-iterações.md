@@ -50,15 +50,15 @@ Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao 
 | ------------------- | ------------------- |
 |  Data de Início |  14/06/2021 |
 |  Data de Término |  28/06/2021 |
-|  Total de Pontos |  -- pontos |
+|  Total de Pontos |  73 pontos |
 |  Duração |  15 dias |
 
 ## História do Sprint
 | Casos de Uso |  Tarefa  | Pontos |  Issues |Responsável | Finalizada |
 | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
-|  Cadastro de vagas de serviço |  Cadastrar vagas de serviços | 0 | [#1](https://github.com/ES2-UFPI/JOBi/issues/1), [#19](https://github.com/ES2-UFPI/JOBi/issues/19), [#2](https://github.com/ES2-UFPI/JOBi/issues/2), [#3](https://github.com/ES2-UFPI/JOBi/issues/3), [#24](https://github.com/ES2-UFPI/JOBi/issues/24), [#13](https://github.com/ES2-UFPI/JOBi/issues/13)  | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
-|  Listagem de vagas de serviços |  Visualizar vagas disponíveis ao prestador | 0 | [#16](https://github.com/ES2-UFPI/JOBi/issues/16), [#4](https://github.com/ES2-UFPI/JOBi/issues/4), [#21](https://github.com/ES2-UFPI/JOBi/issues/21)  | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
-|  Troca de mensagens |  Chat | 0 | [#16](https://github.com/ES2-UFPI/JOBi/issues/16), [#28](https://github.com/ES2-UFPI/JOBi/issues/28), [#5](https://github.com/ES2-UFPI/JOBi/issues/5) | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de vagas de serviço |  Cadastrar vagas de serviços | 17 | [#43](https://github.com/ES2-UFPI/JOBi/issues/43), [#44](https://github.com/ES2-UFPI/JOBi/issues/44), [#45](https://github.com/ES2-UFPI/JOBi/issues/45), [#48](https://github.com/ES2-UFPI/JOBi/issues/48)  | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) | <ul><li>- [ ] Sim </li></ul> |
+|  Listagem de vagas de serviços |  Visualizar vagas disponíveis ao prestador | 26 | [#46](https://github.com/ES2-UFPI/JOBi/issues/46), [#47](https://github.com/ES2-UFPI/JOBi/issues/47), [#52](https://github.com/ES2-UFPI/JOBi/issues/52) | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
+|  Troca de mensagens |  Chat | 30 | [#49](https://github.com/ES2-UFPI/JOBi/issues/49), [#50](https://github.com/ES2-UFPI/JOBi/issues/50), [#51](https://github.com/ES2-UFPI/JOBi/issues/51) | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
 
 ## Sprint Review
 ### Atividades planejadas
