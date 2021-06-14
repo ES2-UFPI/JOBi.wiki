@@ -22,3 +22,4 @@ No âmbito de consolidar e repassar o conhecimento utilizado para o funcionament
 * [Tutorial de Chat utilizando WebSocket](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-Chat)
 * [Tutorial de comunicação com servidor Google Platform](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-comunica%C3%A7%C3%A3o-com-servidor)
 * [Tutorial de persistência de dados utilizando NodeJS + Express + Sequelize ORM](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-persist%C3%AAncia-de-dados)
+* [Tutorial de Teste em NodeJs](https://github.com/ES2-UFPI/JOBi/wiki/Tutorial-de-testes-em-NodeJS)
