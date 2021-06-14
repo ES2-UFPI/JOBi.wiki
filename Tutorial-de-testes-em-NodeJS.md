@@ -1,20 +1,25 @@
 # Exemplo utilizando a biblioteca Jest
-
+--------
 ## Instalação
 
 As bibliotecas a serem utilizadas para testes no NodeJS são: 'Jest' e 'Supertest'. Segue abaixo a instalação:
 
 Instale Jest usando _yarn_:
 
-`yarn add --dev jest`
-`yarn add --dev supertest`
+```Shell
+yarn add --dev jest
+yarn add --dev supertest
+```
+
 
 Ou usando _npm_:
+```Shell
+npm install --save-dev jest
+npm install --save-dev supertest
+```
 
-`npm install --save-dev jest`
-`npm install --save-dev supertest`
-
-## Utilização
+-------
+## Codificação
 
 O exemplo a seguir se faz utilizando uma aplicação básica com Express.
 
@@ -74,5 +79,22 @@ describe('teste de rotas', () => {
       
 })
 ```
+-----
 
+## Utilização e Testes
 
+Os métodos utilizados são os listados abaixo:
+* **Describe :** É um método da lib *Jest* que inicializa blocos de teste.
+* **It :** É um método da lib *Jest*. Sua funcionalidade é inicializar testes unitários dentro dos blocos de teste. 
+* **Request :** É um método da lib *supertest*. Utilizado para fazer requisições dentro do arquivo teste a fim de testar as respostas do nosso servidor.
+* **Expect :** É um método da lib *Jest*. Verifica se os valores obtidos correspondem com os valores esperados.
+
+Após implementado os arquivos testes desejados no seu projeto, execute o seguinte comando no seu terminal:
+
+`npm test`
+
+Se tudo ocorrer como o esperado, os resultados do seu teste será parecido com esse:
+
+<p align="center">
+  <img src="https://i.imgur.com/FzmETDD.jpeg">
+</p>
