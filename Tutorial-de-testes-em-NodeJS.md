@@ -2,7 +2,7 @@
 --------
 ## Instalação
 
-As bibliotecas a serem utilizadas para testes no NodeJS são: 'Jest' e 'Supertest'. Segue abaixo a instalação:
+As bibliotecas a serem utilizadas para testes no NodeJS são: _Jest_ e _Supertest_. Segue abaixo a instalação:
 
 Instale Jest usando _yarn_:
 
@@ -53,7 +53,7 @@ No arquivo _package.json_, tem-se as seguintes alterações:
   },
 ```
 
-Arquivo _index.spec.js_
+O arquivo de teste _index.spec.js_ ficou da seguinte maneira:
 
 ```Javascript
 const request = require('supertest');
@@ -87,14 +87,16 @@ Os métodos utilizados são os listados abaixo:
 * **Describe :** É um método da lib *Jest* que inicializa blocos de teste.
 * **It :** É um método da lib *Jest*. Sua funcionalidade é inicializar testes unitários dentro dos blocos de teste. 
 * **Request :** É um método da lib *supertest*. Utilizado para fazer requisições dentro do arquivo teste a fim de testar as respostas do nosso servidor.
-* **Expect :** É um método da lib *Jest*. Verifica se os valores obtidos correspondem com os valores esperados.
+* **Expect :** É um método da lib *Jest*. Verifica se os valores obtidos correspondem aos valores esperados.
 
 Após implementado os arquivos testes desejados no seu projeto, execute o seguinte comando no seu terminal:
 
 `npm test`
+ou
+`yarn test`
 
 Se tudo ocorrer como o esperado, os resultados do seu teste será parecido com esse:
-
+<br><br>
 <p align="center">
   <img src="https://i.imgur.com/FzmETDD.jpeg">
 </p>
