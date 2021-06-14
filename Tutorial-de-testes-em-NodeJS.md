@@ -18,7 +18,7 @@ Ou usando _npm_:
 
 O exemplo a seguir se faz utilizando uma aplicação básica com Express.
 
-```
+```Javascript
 const express = require('express');
 const app = express();
 
@@ -39,7 +39,40 @@ app.post('/users', (req, res) => {
 module.exports = app;
 ```
 
+No arquivo _package.json_, tem-se as seguintes alterações:
 
+```Javascript
+"scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+```
 
+Arquivo _index.spec.js_
+
+```Javascript
+const request = require('supertest');
+const app = require('./server');
+
+describe('teste de rotas', () => {
+    it('teste de get', async () => {
+        const res = await request(app).get('/');
+        expect(res.statusCode).toEqual(200);
+        expect(res.body).toHaveProperty('message');
+    })
+
+    it('teste de post', async () => {
+        const res = await request(app)
+        .post('/users')
+        .send({
+            usuario: "Pedro",
+            senha: "senha1234"
+        })
+        expect(res.statusCode).toEqual(200);
+        expect(res.body).toHaveProperty('usuario');
+    })
+      
+})
+```
 
 
