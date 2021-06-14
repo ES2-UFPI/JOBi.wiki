@@ -1,4 +1,4 @@
-# Tutorial de testes em NodeJS
+## Exemplo utilizando a biblioteca Jest
 
 A biblioteca a ser utilizada para testes no NodeJS é a 'Jest'. Segue abaixo a instalação:
 
