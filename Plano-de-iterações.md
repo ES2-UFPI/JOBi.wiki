@@ -41,7 +41,7 @@ Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao 
 * Corrigir o cadastro de prestador, e outros possíveis bugs na API.
 * Dividir melhor as tarefas entre os integrantes.
 ### Avaliação
-* [Avaliação da Sprint](https://docs.google.com/spreadsheets/d/1xmZdxxI_Oex8kGRE5h27G58G2QFFwHPWJ--xGCcYje8/edit#gid=0)
+* [Avaliação da Sprint 1](https://docs.google.com/spreadsheets/d/1xmZdxxI_Oex8kGRE5h27G58G2QFFwHPWJ--xGCcYje8/edit#gid=0)
 
 
 # Iteração 2
@@ -81,7 +81,7 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 ### Ações
 * ---
 ### Avaliação
-* [Avaliação da Sprint]()
+* [Avaliação da Sprint 1](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
 
 
 
