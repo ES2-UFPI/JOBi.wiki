@@ -81,7 +81,7 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 ### Ações
 * ---
 ### Avaliação
-* [Avaliação da Sprint 1](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
+* [Avaliação da Sprint 2](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
 
 
 
