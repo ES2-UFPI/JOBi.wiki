@@ -77,9 +77,11 @@ Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao 
 Todas foram implementadas, com exceção do sistema de vagas no frontend que permaneceu imcompleta.
 ## Sprint Retrospective
 ### Problemas
-* ---
+* Conexão incompleta no sistema de vagas entre backend e frontend.
+* Dificuldade com certas estilizações no frontend.
 ### Ações
-* ---
+* Distribuir uma melhor divisão entre issues de implementação de funções, e estilização no frontend.
+* Focar mais no desenvolvimento com todo o time participando do frontend, e buscar métodos de estilização.
 ### Avaliação
 * [Avaliação da Sprint 2](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
 * ---
