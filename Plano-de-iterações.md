@@ -82,7 +82,40 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 * ---
 ### Avaliação
 * [Avaliação da Sprint 2](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
+* ---
+# Iteração 3
+## Informações do Sprint
+| Tópicos  |  Informações  |
+| ------------------- | ------------------- |
+|  Data de Início |  05/07/2021 |
+|  Data de Término | 19/06/2021 |
+|  Total de Pontos |  73 pontos |
+|  Duração |  14 dias |
 
+## História do Sprint
+| Casos de Uso |  Tarefa  | Pontos |  Issues |Responsável | Finalizada |
+| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+|  Cadastro de vagas de serviço |  Cadastrar vagas de serviços | 17 | [#43](https://github.com/ES2-UFPI/JOBi/issues/43), [#44](https://github.com/ES2-UFPI/JOBi/issues/44), [#45](https://github.com/ES2-UFPI/JOBi/issues/45), [#48](https://github.com/ES2-UFPI/JOBi/issues/48)  | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) | <ul><li>- [X] Sim </li></ul> |
+|  Listagem de vagas de serviços |  Visualizar vagas disponíveis ao prestador | 26 | [#46](https://github.com/ES2-UFPI/JOBi/issues/46), [#47](https://github.com/ES2-UFPI/JOBi/issues/47), [#52](https://github.com/ES2-UFPI/JOBi/issues/52) | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [ ] Sim </li></ul> |
+|  Troca de mensagens |  Chat | 30 | [#49](https://github.com/ES2-UFPI/JOBi/issues/49), [#50](https://github.com/ES2-UFPI/JOBi/issues/50), [#51](https://github.com/ES2-UFPI/JOBi/issues/51) | Pedro e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))<br> Manassés e Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) | <ul><li>- [X] Sim </li></ul> |
+
+## Sprint Review
+### Atividades planejadas
+1.
+2.
+3.
+4.
+5.
+
+### Implementado
+
+## Sprint Retrospective
+### Problemas
+* ---
+### Ações
+* ---
+### Avaliação
+* Avaliação da Sprint 3
 
 
 
