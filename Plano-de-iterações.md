@@ -84,7 +84,6 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 * Focar mais no desenvolvimento com todo o time participando do frontend, e buscar métodos de estilização.
 ### Avaliação
 * [Avaliação da Sprint 2](https://docs.google.com/spreadsheets/d/1OFRFqJIKlrxb6wMYmJd6PO2bEbgshhVpcBCrvY5xC-w/edit)
-* ---
 # Iteração 3
 ## Informações do Sprint
 | Tópicos  |  Informações  |
