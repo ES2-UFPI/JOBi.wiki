@@ -90,7 +90,7 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 | ------------------- | ------------------- |
 |  Data de Início |  05/07/2021 |
 |  Data de Término | 19/06/2021 |
-|  Total de Pontos |  00 pontos |
+|  Total de Pontos | 69 pontos |
 |  Duração |  14 dias |
 
 ## História do Sprint
