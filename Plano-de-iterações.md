@@ -105,6 +105,7 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 | Seleção de candidato | Desaprovar candidato | | | | <ul><li>- [ ] Sim </li></ul>|
 | Seleção de candidato | Contratar candidato | | | |<ul><li>- [ ] Sim </li></ul> |
 | Notificações | Notificar alterações na vaga | | | |<ul><li>- [ ] Sim </li></ul> |
+| Troca de mensagens | Integrar chat com candidatos | | | |<ul><li>- [ ] Sim </li></ul> |
 
 ## Sprint Review
 ### Atividades planejadas
