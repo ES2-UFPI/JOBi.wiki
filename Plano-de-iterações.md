@@ -126,16 +126,18 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 16. Permitir interação candidato-prestador aprovado através do chat no frontend
 
 ### Implementado
-Todas a atividades planejadas foram feitas, com exceção  das atividade 15, 7.
+Todas a atividades planejadas foram feitas, com exceção das atividades de listar vagas de um candidato, e a aprovação de um candidato para uma vaga.
 
 ## Sprint Retrospective
 ### Problemas
-* Alguns problemas de estilização nas páginas
+* Alguns problemas de estilização nas páginas.
 * Problemas em subscrever códigos no github (solução de conflitos)
 * Implementação de testes do Github Actions.
 
 ### Ações
-* 
+* Mudar o desenvolvimento frontend para usar alguma tecnologia que ajude na estilização.
+* Mais atenção ao resolver conflitos.
+* Verificar um modo de se conectar com o banco através do ambiente do Github Actions.
 ### Avaliação
 * [Avaliação da Sprint 3](https://docs.google.com/spreadsheets/d/1NjmFNdmn87oRqaEMGFTavEcKUE2C-c5yv7wHNMa3_s4/edit?usp=sharing)
 
