@@ -109,6 +109,23 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 
 ## Sprint Review
 ### Atividades planejadas
+1. Fazer estilização página de cadastro de vaga no frontend
+2. Fazer lógica de cadastro de vaga no frontend
+3. Implementar vagas no frontend
+4. Implementar relação de candidatos no backend
+5. Implementar função de se candidatar a vaga no frontend
+6. Implementar listagem de vagas do prestador se candidatou no frontend
+7. Fazer estilização da página de vagas de prestador se candidatou no frontend
+8. Implementar listagem de vagas do contratante no frontend
+9. Fazer estilização da página de vagas do contratante no frontend
+0. Lógica de listar candidatos de uma vaga no frontend
+10. Estilização de página de listagem de candidatos no frontend
+11. Implementar lógica de contratação de candidato no backend
+12. Implementar aprovação de candidato no frontend
+13. Implementar lógica de alteração de vaga no backend
+14. Implementar lógica de notificações de vaga no backend
+15. Implementar notificações de alterações em uma vaga no frontend
+16. Permitir interação candidato-prestador aprovado através do chat no frontend
 
 ### Implementado
 
@@ -118,8 +135,7 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 ### Ações
 * ---
 ### Avaliação
-* Avaliação da Sprint 3
-
+* [Avaliação da Sprint 3](https://docs.google.com/spreadsheets/d/1NjmFNdmn87oRqaEMGFTavEcKUE2C-c5yv7wHNMa3_s4/edit?usp=sharing)
 
 
 
