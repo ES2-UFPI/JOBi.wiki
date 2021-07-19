@@ -74,7 +74,7 @@ Todas as atividades exceto a atividade 11 e corrigir alguns bugs relacionado ao 
 10. Criar barra de navegação do home no frontend
 11. Implementar vagas no frontend.
 ### Implementado
-Todas foram implementadas, com exceção do sistema de vagas no frontend que permaneceu imcompleta.
+Todas foram implementadas, com exceção do sistema de vagas no frontend que permaneceu incompleta.
 ## Sprint Retrospective
 ### Problemas
 * Conexão incompleta no sistema de vagas entre backend e frontend.
@@ -96,16 +96,16 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 ## História do Sprint
 | Casos de Uso |  Tarefa  | Pontos |  Issues |Responsável | Finalizada |
 | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
-|  Cadastro de vagas de serviço |  Cadastrar vagas de serviços | | | | <ul><li>- [ ] Sim </li></ul>|
-|  Listagem de vagas de serviços |  Visualizar vagas disponíveis ao prestador| | | | <ul><li>- [ ] Sim </li></ul> |
-|  Listagem de vagas de serviços |  Candidatar-se a vaga de serviços | | | | <ul><li>- [ ] Sim </li></ul> |
-|  Listagem de vagas de serviços |  Listar vagas que se candidatou | | | | <ul><li>- [ ] Sim </li></ul> |
-|  Listagem de vagas de serviços | Listar vagas cadastradas | | | | <ul><li>- [ ] Sim </li></ul> |
-| Seleção de candidato | Aprovar candidato| | | | <ul><li>- [ ] Sim </li></ul>|
-| Seleção de candidato | Desaprovar candidato | | | | <ul><li>- [ ] Sim </li></ul>|
-| Seleção de candidato | Contratar candidato | | | |<ul><li>- [ ] Sim </li></ul> |
-| Notificações | Notificar alterações na vaga | | | |<ul><li>- [ ] Sim </li></ul> |
-| Troca de mensagens | Integrar chat com candidatos | | | |<ul><li>- [ ] Sim </li></ul> |
+|  Cadastro de vagas de serviço |  Cadastrar vagas de serviços | 6 | [#83](https://github.com/ES2-UFPI/JOBi/issues/83) , [#84](https://github.com/ES2-UFPI/JOBi/issues/84)| Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) e Naum ([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) | <ul><li>- [x] Sim </li></ul>|
+|  Listagem de vagas de serviços |  Visualizar vagas disponíveis ao prestador| 10 | [#66](https://github.com/ES2-UFPI/JOBi/issues/66)| Manassés([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) e Pedro ([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))| <ul><li>- [x] Sim </li></ul> |
+|  Listagem de vagas de serviços |  Candidatar-se a vaga de serviços | 5 |[#87](https://github.com/ES2-UFPI/JOBi/issues/87), [#86](https://github.com/ES2-UFPI/JOBi/issues/86) | Pedro([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend), [Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) | <ul><li>- [x] Sim </li></ul> |
+|  Listagem de vagas de serviços |  Listar vagas que se candidatou | 4 | [#88](https://github.com/ES2-UFPI/JOBi/issues/88)| | <ul><li>- [ ] Sim </li></ul> |
+|  Listagem de vagas de serviços | Listar vagas cadastradas | |[#89](https://github.com/ES2-UFPI/JOBi/issues/89), [#103](https://github.com/ES2-UFPI/JOBi/issues/103) |Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) e Pedro([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) | <ul><li>- [x] Sim </li></ul> |
+| Seleção de candidato | Aprovar candidato|3|[#93](https://github.com/ES2-UFPI/JOBi/issues/93)| | <ul><li>- [ ] Sim </li></ul>|
+| Seleção de candidato | Desaprovar candidato |3| | | <ul><li>- [ ] Sim </li></ul>|
+| Seleção de candidato | Contratar candidato |3 |[#92](https://github.com/ES2-UFPI/JOBi/issues/92) | |<ul><li>- [ ] Sim </li></ul> |
+| Notificações | Notificar alterações na vaga | 18 |[#96](https://github.com/ES2-UFPI/JOBi/issues/96) , [#95](https://github.com/ES2-UFPI/JOBi/issues/95)| Manassés([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend)) e Naum([Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend))| <ul><li>- [x] Sim </li></ul> |
+| Troca de mensagens | Integrar chat com candidatos | 4 |[#85](https://github.com/ES2-UFPI/JOBi/issues/85) | Mizael([Frontend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3AFrontend), [Backend](https://github.com/ES2-UFPI/JOBi/issues?q=is%3Aissue+is%3Aopen+label%3ABackend)) |<ul><li>- [x] Sim </li></ul> |
 
 ## Sprint Review
 ### Atividades planejadas
@@ -128,12 +128,16 @@ Todas foram implementadas, com exceção do sistema de vagas no frontend que per
 16. Permitir interação candidato-prestador aprovado através do chat no frontend
 
 ### Implementado
+Todas a atividades planejadas foram feitas, com exceção  das atividade 15, 7.
 
 ## Sprint Retrospective
 ### Problemas
-* ---
+* Alguns problemas de estilização nas páginas
+* Problemas em subscrever códigos no github (solução de conflitos)
+* Implementação de testes do Github Actions.
+
 ### Ações
-* ---
+* 
 ### Avaliação
 * [Avaliação da Sprint 3](https://docs.google.com/spreadsheets/d/1NjmFNdmn87oRqaEMGFTavEcKUE2C-c5yv7wHNMa3_s4/edit?usp=sharing)
 
